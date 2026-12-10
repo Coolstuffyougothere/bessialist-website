@@ -1,7 +1,7 @@
 'use strict';
 (function () {
   var PODS = [
-    { name: 'Procurement and technical & commercial review', title: 'Procurement and technical & commercial review: our flagship', counts: [0, 0, 2, 1, 1, 0],
+    { name: 'Procurement', title: 'Procurement and technical & commercial review: our flagship', counts: [0, 0, 2, 1, 1, 0],
       what: 'Technical spec, tender to 4–6 integrators, technical and commercial review of bids and of supply, LTSA and EPC contracts, supplier due diligence and negotiation support.',
       who: 'Two battery technology specialists (cells, PCS, EMS), a contracts lead and a finance analyst.',
       len: 'Typically 10 to 14 weeks' },

@@ -1,2 +1,6 @@
 User-agent: *
 Allow: /
+
+# Not launched yet: index.html carries a noindex tag.
+# Crawling stays allowed so search engines can read that tag;
+# blocking them here would stop them seeing it.
